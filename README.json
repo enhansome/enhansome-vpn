@@ -17,11 +17,11 @@
                 "id": 12522239,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T00:03:34Z",
+                "last_commit": "2026-12-01T01:33:25Z",
                 "open_issues": 162,
                 "owner": "PurpleI2P",
                 "repo": "i2pd",
-                "stars": 4288,
+                "stars": 4289,
                 "topics": [
                   "anonymity",
                   "c-plus-plus",
@@ -116,7 +116,7 @@
             "open_issues": 37,
             "owner": "SeaHOH",
             "repo": "GotoX",
-            "stars": 755,
+            "stars": 756,
             "topics": [
               "auto-proxy",
               "bypass-sni",
@@ -163,7 +163,7 @@
             "open_issues": 37,
             "owner": "SeaHOH",
             "repo": "GotoX",
-            "stars": 755,
+            "stars": 756,
             "topics": [
               "auto-proxy",
               "bypass-sni",
@@ -199,7 +199,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:43:32.546Z",
+    "last_updated": "2026-12-01T08:42:18.776Z",
     "original_repository_info": {
       "archived": false,
       "description": "科学上网的有趣项目集锦，欢迎大家pr自己喜欢的项目到这里。",
